@@ -39,4 +39,8 @@ Or you can hard code this:
 
 ``` matlab
 addpath(genpath('theplacewhereyouhavethefolder\eeglab2019_1\'));
-```
+```  
+
+
+[**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
+[**To the A_merge_sets page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/A_merge_sets)  
