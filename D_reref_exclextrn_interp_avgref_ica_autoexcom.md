@@ -189,5 +189,5 @@ it does seem like the standard error also increases.
 
 
 [**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
-[**Back to the Bb_downs_filter_chaninfo_exclchan page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/Bb_downs_filter_chaninfo_exclchan)  
-[**To the D_reref_exclextrn_interp_avgref_ica_autoexcom page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/D_reref_exclextrn_interp_avgref_ica_autoexcom)
+[**Back to the C_manual_check page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/C_manual_check)  
+[**To the E_epoching page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/E_epoching)
