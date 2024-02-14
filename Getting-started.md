@@ -12,8 +12,6 @@ for version eeglab2019_1)
 You need to install the [ERPlab](https://erpinfo.org/erplab) plugin.
 (these scripts work with erplab8.01)
 
-[Back to top](#eeg-pipeline-using-eeglab)
-
 ### Installation 
 
 Download a copy of [EEGlab](https://sccn.ucsd.edu/eeglab/download.php).
@@ -22,10 +20,6 @@ To install the ERPlab, either download it from
 [Github](https://github.com/lucklab/erplab/releases) and save it in the
 "Plugins" folder in EEGlab, or open EEGlab and download it via
 File--\>Manage EEGLAB extension and look for ERPlab.
-
-[Back to top](#eeg-pipeline-using-eeglab)
-
-<!-- USAGE EXAMPLES -->
 
 ### Usage 
 
@@ -39,3 +33,5 @@ Or you can hard code this:
 
 ``` matlab
 addpath(genpath('theplacewhereyouhavethefolder\eeglab2019_1\'));
+
+[Back to the home page](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)
