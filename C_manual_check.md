@@ -61,4 +61,4 @@ variable and save it again.
 
 [**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
 [**Back to the Bb_downs_filter_chaninfo_exclchan page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/Bb_downs_filter_chaninfo_exclchan)  
-[**To the C_manual_check page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/D_reref_exclextrn_interp_avgref_ica_autoexcom)
+[**To the D_reref_exclextrn_interp_avgref_ica_autoexcom page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/D_reref_exclextrn_interp_avgref_ica_autoexcom)
