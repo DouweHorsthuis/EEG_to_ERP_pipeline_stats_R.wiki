@@ -4,4 +4,4 @@ We use the `pop_rt2text` function that comes with ERP lab. [Click here](https://
   
 [**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
 [**Back to the E_epoching page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/E_epoching)  
-[**To the G_building_dashboard_group page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/G_building_dashboard_group)
+[**To the G_grandmeans page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/G_grandmeans)
