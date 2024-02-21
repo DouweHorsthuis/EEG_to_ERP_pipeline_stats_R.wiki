@@ -60,4 +60,4 @@ EEG = pop_interp(EEG, ALLEEG(1).chanlocs, 'spherical');%
   
 [**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
 [**Back to the D_reref_exclextrn_interp_avgref_ica_autoexcom page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/D_reref_exclextrn_interp_avgref_ica_autoexcom)  
-[**To the E_epoching page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/E_epoching)
+[**To the F_RT page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/F_RT)
