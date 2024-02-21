@@ -8,4 +8,3 @@ In this script you choose the time window for your condition and you take the me
 
 [**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
 [**Back to the H_building_dashboard_group page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/H_building_dashboard_group)  
-[**To the G_building_dashboard_group page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/G_building_dashboard_group)
