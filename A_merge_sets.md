@@ -73,5 +73,5 @@ function uses edf files created by our eye-tracker (sr-research eyelink
 looked throughout the experiment.
 
 [**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
-[**Back to the Getting started page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/Getting-started)  
+[**Back to the Getting started page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/A__Getting-Started)  
 [**To the Ba_cleaning_optional page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/Ba_cleaning_optional)  
