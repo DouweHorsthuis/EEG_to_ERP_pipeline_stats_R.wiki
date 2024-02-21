@@ -12,7 +12,7 @@ changeable, but are pre-tested and worked for multiple publications.
 -   [ERPlab](https://github.com/lucklab/erplab) (EEGlab plugin)
 -   [Rstudio](https://www.rstudio.com/)
 
-### Visual representation of the pipeline {#visual-representation-of-the-pipeline}
+### Visual representation of the pipeline
 
 ![](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/blob/main/images/Procesflow.png)
 
