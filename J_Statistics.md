@@ -14,3 +14,6 @@ deviation. After that it plots the data in a violin/box plot.
 
 You can design your mixed-effects model and, after that, create a
 summary with the results of your model computation.
+
+[**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
+[**Back to the I_individual_trials_export page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/I_individual_trials_export)  
