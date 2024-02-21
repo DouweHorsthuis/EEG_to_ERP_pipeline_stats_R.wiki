@@ -9,5 +9,5 @@ Besides text and ERPs we include eye tracking gaze, on an individual level the `
 Then we have 3 plots that say something about the quality of the data. We have 1 plot with bridged channels, this one is empty if there are no bridged channels. For this we use `plotting_bridged_channels`, which is an adaptation on `eBridge`, this is only ran on an individual level. We also look at the location of the deleted channels using `plot_deleted_chan_location` and combine these on a group level using `plot_group_deleted_chan_location`. Lastly we show the remaining compontens (so the not deleted ones) from the ICA. This should give some insight into the state of the data. 
 
 [**Back to the home page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki)  
-[**Back to the F_RT page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/F_RT/)  
-[**To the G_building_dashboard_group page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/G_building_dashboard_group)
+[**Back to the G_grandmeans page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/G_grandmeans)  
+[**To the I_individual_trials_export page**](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/wiki/I_individual_trials_export)
