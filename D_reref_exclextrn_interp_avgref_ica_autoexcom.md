@@ -54,7 +54,7 @@ explanation](https://sccn.ucsd.edu/wiki/Makoto's_preprocessing_pipeline#Interpol
   
 [Back to top](#eeg-pipeline-using-eeglab)
 
-### PCA {#pca}
+### PCA
 
 The PCA is set to the amount of channels deleted -1 (for the average
 reference), the PCA will dictate how many components the ICA will
@@ -112,7 +112,7 @@ bad_components = find(ICA_components(:,3)>0.80 & ICA_components(:,1)<0.05);% loo
   
 [Back to top](#eeg-pipeline-using-eeglab)
 
-#### Impact of ICA on simple ERPs {#impact-of-ica-on-simple-erps}
+#### Impact of ICA on simple ERPs 
 
 This is an example of what the ICA does to an ERP.
 ![ERP-ICA-vs-no-ICA](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/blob/main/images/filtering/1%252645-withandwithout-ica.jpg)
