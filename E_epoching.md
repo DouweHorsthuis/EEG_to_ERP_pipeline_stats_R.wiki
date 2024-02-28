@@ -17,7 +17,7 @@ specific bin and run the script multiple times. [see this for
 information on how to create a binlist.txt
 file](https://github.com/DouweHorsthuis/EEG_to_ERP_pipeline_stats_R/blob/main/images/binlist.PNG),
 or [see this
-tutorial](https://github.com/lucklab/erplab/wiki/ERP-Bin-Operations)
+tutorial](https://github.com/lucklab/erplab/wiki/ERP-Bin-Operations), or for more info see [this tutorial that includes RTs](https://github-wiki-see.page/m/ucdavis/erplab/wiki/Assigning-Events-to-Bins-with-BINLISTER:-Tutorial)
 
 After that you set the time for the epoch. This is pre-defined in the
 variable epoch_time and baseline_time at the start. After that we use
